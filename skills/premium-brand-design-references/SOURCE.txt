@@ -1,0 +1,4 @@
+Source: Wrapper SKILL.md written for this kit; references/ are design analyses from https://github.com/VoltAgent/awesome-design-md (linear, vercel, stripe)
+License: MIT (VoltAgent) for references/; wrapper under the kit's MIT license
+Bundled in the anti-vibe-code kit (2026-12). The copy may carry small local edits
+(safety notes, fixes); compare with upstream for the original.

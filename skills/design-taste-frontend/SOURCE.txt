@@ -1,0 +1,4 @@
+Source: https://github.com/leonxlnx/taste-skill (skills/taste-skill, name: design-taste-frontend, as of commit 85fc47e)
+License: MIT (Leonxlnx)
+Bundled in the anti-vibe-code kit (2026-12). The copy may carry small local edits
+(safety notes, fixes); compare with upstream for the original.

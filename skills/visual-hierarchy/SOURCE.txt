@@ -1,0 +1,2 @@
+Source: written for this kit (2026-10-05), from a design reel by designs_by_max ("Design rule in 10 seconds"). Example images not bundled.
+License: MIT (kit license).

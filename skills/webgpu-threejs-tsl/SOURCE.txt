@@ -1,0 +1,6 @@
+Source: https://github.com/dgreenheck/webgpu-claude-skill/tree/main/skills/webgpu-threejs-tsl (Dan Greenheck, three.js contributor; 1.2k stars; also mirrored as "verified" in JetBrains/skills)
+License: MIT per README and .claude-plugin/plugin.json (repo ships no LICENSE file; code examples derived from three.js, MIT).
+Copied by hand 2026-10-03 at repo HEAD (last upstream push 2026-04-10). Plugin manifests and .cursor rules not copied.
+Vetted: SKILL.md, REFERENCE.md, 7 docs, 5 examples, 2 templates. Markdown + example .js only, never executed by the skill; no hooks, installers, telemetry or prompt-injection text. Only outbound links are threejs.org, github.com/mrdoob, toji.dev, webgpureport.org.
+Currency: already notes PostProcessing -> RenderPipeline (r183). Installed three is 0.186.x as of 2026-10-03.
+Local edits: one "Local note" paragraph under the title (verify against installed version; threejs-tsl owns verification; self-host under CSP).

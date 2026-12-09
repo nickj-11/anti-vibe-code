@@ -1,0 +1,1 @@
+Source: https://github.com/vyralcontent/content-skills (skills/viral-short-form), MIT. Vetted + installed 2026-10-02. Local edits: removed Vyral product pitch + remote banner; added no-invented-numbers guard.

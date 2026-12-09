@@ -1,0 +1,4 @@
+Source: https://github.com/vercel-labs/agent-skills (skills/composition-patterns)
+License: MIT (Vercel), declared in SKILL.md
+Bundled in the anti-vibe-code kit (2026-12). The copy may carry small local edits
+(safety notes, fixes); compare with upstream for the original.

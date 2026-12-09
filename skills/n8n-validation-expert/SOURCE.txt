@@ -1,0 +1,5 @@
+Source: https://github.com/czlonkowski/n8n-skills (skills/n8n-validation-expert)
+Repo: czlonkowski/n8n-skills - ~6.4k stars - MIT (same vendor as the installed n8n trio)
+Commit: 19cd793f4789 (2026-09-16). Vetted + installed 2026-10-02 (all files read; markdown only).
+Local edits:
+- Added local note: never activate / change settings / run side-effect tests without the user's yes; credentials only in n8n credentials; SQL examples with {{ }} interpolation are illustrations, use parameterized queries.

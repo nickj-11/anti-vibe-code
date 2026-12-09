@@ -1,0 +1,5 @@
+Source: https://github.com/twostraws/SwiftUI-Agent-Skill/tree/main/swiftui-pro
+Repo: twostraws/SwiftUI-Agent-Skill (Paul Hudson, Hacking with Swift) - 4.9k stars - MIT
+Commit: be297ff80ddd (2026-04-20)
+Fetched: 2026-10-01
+Not copied: duplicate plugin copy (skills/), .claude-plugin/, agents/, assets/ icons.

@@ -1,0 +1,7 @@
+Source: https://github.com/MengTo/Skills
+Path: agent-skills/ui/audit-ai-design-slop
+Commit: d5bd3a7e9c9f4b00853e84fffa60bc38eee9e744
+Commit date: 2026-10-01
+License: MIT (see LICENSE)
+Installed: 2026-10-01, vetted (no scripts, hooks, downloads or network calls).
+Local edits: dropped Codex-only agents/openai.yaml; bundled ARTICLE.md from agent-skills/ui/no-ai-design-slop and pointed the link at it.

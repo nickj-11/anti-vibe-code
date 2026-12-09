@@ -1,0 +1,9 @@
+Source: https://github.com/pmndrs/glyph/tree/main/.agents/skills/tsl (MIT, (c) 2026 Justin Walsh; LICENSE kept)
+Upstream of that: thejustinwalsh/three-flatland skills/tsl @ 2935a89.
+Copied by hand 2026-10-03 (no installer run). Vetted: all 8 files read; markdown only; no scripts, hooks, telemetry or remote calls.
+Local edits:
+- Renamed tsl -> threejs-tsl.
+- Removed pmndrs/glyph repo-specific details (pnpm --filter commands, their patched @types/three numbers, "Vitexec GPU lane", font-artifact proof) and generalized them; kept the point (TSL can make tsc slow; measure, don't cast to any).
+- Hardware/frame-time evidence now points at headed Chrome on the Mac (headless = SwiftShader software rendering).
+- Dropped agents/openai.yaml (Codex metadata).
+- Provenance line cross-links webgpu-threejs-tsl (API recipes) and threejs-production (shipping/perf).

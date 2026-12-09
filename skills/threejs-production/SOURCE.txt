@@ -1,0 +1,8 @@
+Written by Claude, 2026-10-03 (not third-party). No license restrictions.
+Grounded in: three.js official agent guidance (https://threejs.org/docs/llms.txt), three.js manual "Color management"
+(manual/pages/color-management.html on the dev branch), glTF Transform CLI source v4.5.x (optimize flags, KTX-Software >= 4.4
+requirement), Chromium SwiftShader docs (headless = software WebGL), GSAP licence change (April 2025), npm release dates
+(three 0.186, R3F 9, drei 10, @theatre/core last release 2024-05), Bruno Simon's 2025 portfolio case study (Awwwards),
+and lessons from a shipped marketing-site coffee scene ( self-hosted cut-down three, p-driven story,
+compile-before-show, bloom replaced by fresnel/halo, transmission FrontSide, frame-sequence fallback, measured contrast).
+Scripts in references/verify.md were syntax-checked (node --check) and the contrast function unit-tested on a synthetic image.

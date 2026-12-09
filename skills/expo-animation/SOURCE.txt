@@ -1,0 +1,4 @@
+Source: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-animation
+Repo: expo/skills (Expo, official) - 2.6k stars - MIT
+Commit: c0dadf355d4c (2026-09-28)
+Fetched: 2026-10-01

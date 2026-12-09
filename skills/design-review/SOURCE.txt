@@ -1,0 +1,9 @@
+Source: https://github.com/OneRedOak/claude-code-workflows (design-review/: agent, slash command, CLAUDE.md snippet, design-principles-example.md)
+Repo: OneRedOak/claude-code-workflows (Patrick Ellis) - ~3.9k stars - MIT
+Commit: 6a653445125d. Vetted 2026-10-02 (all design-review files read; markdown only).
+This is a re-packaging, not a straight copy: the upstream ships a subagent + slash command bound to the Playwright MCP. Local version:
+- Rewritten as a skill that works with whatever browser tool the session has (Browser pane, claude-in-chrome, Playwright).
+- Same 7-phase method + triage matrix + "problems over prescriptions"; viewport matrix 1440/768/375; WCAG 2.2 AA per the user's accessibility rule; slop pass; product terminology check.
+- Added a quick-check path (scaled to a ship-fast workflow) and a Playwright toHaveScreenshot visual-regression recipe.
+- references/design-principles.md: removed the media-moderation module and the Inter font suggestion.
+- Local rules: read-only on production, no invented proof.

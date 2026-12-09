@@ -1,0 +1,4 @@
+Source: https://github.com/greensock/gsap-skills (skills/gsap-core)
+License: MIT (GreenSock). GSAP itself is free for commercial use but not open source; see gsap.com/standard-license
+Bundled in the anti-vibe-code kit (2026-12). The copy may carry small local edits
+(safety notes, fixes); compare with upstream for the original.

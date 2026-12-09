@@ -1,0 +1,7 @@
+Source: https://github.com/diffusionstudio/lottie (skills/text-to-lottie)
+Repo: diffusionstudio/lottie (Diffusion Studio, YC F24) - ~5.5k stars - MIT
+Commit: 3c72912fad54 (2026-07-25). Vetted + installed 2026-10-02.
+What was read: SKILL.md + all 18 references (markdown only). Player app checked: postinstall only copies canvaskit.wasm from the npm package; dev server writes scene JSON locally.
+Local edits:
+- Added "Local rules (kit)": ask before scaffolding the player (npx degit + npm install); one shared copy at ~/Projects/lottie-player; export to product repos, small files, reduced-motion still; no invented stats/logos.
+- evals/ folder not copied (maintenance-only); SKILL.md pointer updated.

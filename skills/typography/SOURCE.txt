@@ -1,0 +1,5 @@
+Source: https://github.com/danium/practicaltypography (skills/typography)
+Repo: danium/practicaltypography - MIT - paraphrases Butterick's Practical Typography with a provenance registry (no source prose copied).
+Commit: dc7c25f5a448 (2026-08-22). Vetted + installed 2026-10-02 (all 8 files read; markdown only).
+Local edits:
+- Added local note: the user's no-em-dash house style overrides COMP-002; never smart-convert code/data/SMS; tabular numerals for money/mileage/stats.

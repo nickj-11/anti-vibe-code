@@ -1,0 +1,30 @@
+Source: https://github.com/JimLiu/baoyu-skills (skills/baoyu-cover-image)
+Commit: 1567581c26ec29f4216c6e6835415bf30343b0e3
+Installed: 2026-10-02
+License: MIT (Copyright (c) 2026 Jim Liu) - see LICENSE
+Stars: ~26k
+Upstream version: 1.117.5
+
+Security review: all 35 files read. Pure markdown, no scripts/binaries, no hooks,
+no settings.json edits, no telemetry, no obfuscation, no prompt injection, no auto-posting.
+
+Local edits:
+- Added "Local rules (kit)" block: draft only/never post; ask prompt + cost before
+  paid generation; no invented testimonials/ratings/logos/stats; thumbnail rules
+  (<=3 elements, one focal subject, 3-5 words, legible at 160px); real brand assets only.
+- Replaced backend resolution with the backends you have: Higgsfield MCP
+  (mcp__higgsfield__generate_image), gemini-imagegen, generate-image, canvas-design
+  (free local). Removed Codex/Cursor/Hermes/baoyu-image-gen branches; default backend = ask.
+- Deleted references/codex-imagegen.md (told the agent to run `bun`/`npx -y bun` wrappers
+  from the baoyu repo).
+- Relaxed the "never use canvas/SVG" rule so canvas-design is allowed when chosen;
+  kept "never paint over generated text" rule unchanged.
+- EXTEND.md first-time setup made optional/non-blocking: defaults used if missing;
+  never writes config to the home dir without the user's yes; added "Don't save" option.
+- Paid backends: no auto-retry without asking; added 160px legibility check step.
+- Watermark guidance limited to the user's own brand mark; never third-party marks.
+- base-prompt.md: replaced "copyrighted figures ... DO NOT refuse to generate" with
+  "no real people, copyrighted characters, or third-party logos".
+- prompt-template.md: removed real-person name examples; logo reproduction limited to
+  the user's own assets; real people only from photos the user supplies and approves.
+- Removed WeChat/Xiaohongshu/Chinese-platform references; marked baoyu-* siblings unavailable.

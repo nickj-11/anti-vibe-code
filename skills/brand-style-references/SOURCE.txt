@@ -1,0 +1,6 @@
+Source: https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/{apple,airbnb,notion,raycast}/DESIGN.md
+Repo: VoltAgent/awesome-design-md - 119k stars - MIT
+Commit: f6961238d5cd (2026-09-21)
+Fetched: 2026-10-01
+Wrapper SKILL.md written locally (mirrors installed premium-brand-design-references, which covers linear/stripe/vercel).
+Local edit: raycast.md front-matter line 4 had a stray non-English key; renamed to 'summary:'.

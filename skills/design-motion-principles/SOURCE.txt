@@ -1,0 +1,3 @@
+Source: https://github.com/kylezantos/design-motion-principles
+License: MIT (Kyle Zantos)
+Bundled in the anti-vibe-code kit (2026-12).

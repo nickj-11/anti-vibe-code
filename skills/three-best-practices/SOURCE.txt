@@ -1,0 +1,5 @@
+Source: https://github.com/emalorenzo/three-agent-skills (skills/three-best-practices + THREE_BEST_PRACTICES.md), v1.2.0 / skill 2.1.0, three 0.182+.
+License: MIT per package.json and SKILL.md frontmatter (repo ships no LICENSE file). Credits: three.js llms guidance (mrdoob) and Utsubo "100 Three.js Tips".
+Copied by hand 2026-10-03 (the README's "npx add-skill" installer NOT run; the .zip bundles NOT copied).
+Vetted: SKILL.md, 28 rule files, compiled THREE_BEST_PRACTICES.md scanned in full for risky patterns and spot-read; markdown only, no scripts/hooks/telemetry/injection. Stale bits flagged in a local-notes block rather than rewritten.
+Local edits: local-notes block at top (defer to threejs-production; CSP self-hosting; NPOT, folklore-number and UA-sniffing caveats; where rule ids live); import-map heading marked prototype-only; "How to use" points at the compiled doc. Compiled doc copied into this folder.

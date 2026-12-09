@@ -1,0 +1,1 @@
+Source: https://github.com/smixs/visual-skills (image/), CC-BY-4.0, by Serge Shima. Installed 2026-10-02 as image-prompting. Local edits: renamed skill; removed fake Google watermark/Street View prompt; added ask-before-paid-generation note.

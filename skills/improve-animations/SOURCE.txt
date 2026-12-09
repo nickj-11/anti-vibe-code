@@ -1,0 +1,6 @@
+Source: https://github.com/emilkowalski/skills
+Path: skills/improve-animations
+Commit: d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128
+Commit date: 2026-09-24
+License: MIT (see LICENSE)
+Installed: 2026-10-01, vetted (no scripts, hooks, downloads or network calls).

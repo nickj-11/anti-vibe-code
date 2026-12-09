@@ -1,0 +1,29 @@
+Source:   https://github.com/ParthJadhav/app-store-screenshots
+Path:     skills/app-store-screenshots/
+Commit:   8bd752043f33c54e69c2e77dd169fc3fbca8a4e4
+Vetted:   2026-10-02
+License:  MIT (Copyright (c) 2026 Parth Jadhav) -- see LICENSE
+Stars:    ~7.1k at install time
+
+Security review: no hooks, no settings edits, no telemetry, no obfuscated code,
+no prompt injection, no binary downloads. Template API routes (/api/project,
+/api/upload, /api/upload-font) write only to fixed paths inside the project
+(app-store-screenshots.json, public/screenshots/uploaded/<sha1>.png|jpg,
+public/fonts/imported/<sha1>.<ext>); filenames are content hashes, magic-byte
+sniffed, size-capped, with same-origin/Content-Type guards. Asset GET routes
+only accept ^[a-f0-9]{16}\.<ext>$ -- no path traversal. Client fetches are
+same-origin only. Deps are mainstream npm packages (next, react, radix, sharp,
+html-to-image, jszip, dnd-kit...); no postinstall scripts in package.json.
+Repo-root scripts/*.cjs (Playwright bug-bash tests) were NOT copied.
+
+Local edits (SKILL.md):
+- Added "Local rules (kit)" block at top: draft only / never upload or post;
+  ask (prompt + cost) before paid image generation; never invent testimonials,
+  ratings, awards, press quotes, install counts, logos or stats; dependency
+  installs only inside the project directory the user named.
+- Replaced the `npx skills add ParthJadhav/ios-marketing-capture` remote
+  installer with a mention only; install requires the user's approval + manual vet.
+- Removed the closing showcase promo (parthjadhav.com link / tag @parthjadhav8).
+- Visual principles 4 and 6 (award lockups / proof on hero): added
+  "real ones the user supplies only".
+- Added repo LICENSE as LICENSE and this SOURCE.txt. No template code changed.

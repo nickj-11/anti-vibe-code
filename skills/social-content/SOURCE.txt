@@ -1,0 +1,5 @@
+Source: https://github.com/coreyhaines31/marketingskills/tree/main/skills/social
+Repo: coreyhaines31/marketingskills (Corey Haines) - 52k stars - MIT
+Commit: 5b2c0007766c (2026-09-05)
+Fetched: 2026-10-01
+Not copied: evals/, references/listening.md, references/listening-sources-template.md (social-listening tooling: brew installs, curl scraping, driving logged-in LinkedIn/X browser sessions; out of scope for design work).

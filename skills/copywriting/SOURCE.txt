@@ -1,0 +1,7 @@
+Source: https://github.com/coreyhaines31/marketingskills
+Path: skills/copywriting
+Commit: 4821ba165ac1e49aefa33d53d81298a2f3099911
+Commit date: 2026-10-01
+License: MIT (see LICENSE)
+Installed: 2026-10-01, vetted (no scripts, hooks, downloads or network calls).
+Local edits: dropped evals/ (test fixtures); added a no-invented-proof note under the title.

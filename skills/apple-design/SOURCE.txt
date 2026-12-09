@@ -1,0 +1,4 @@
+Source: https://github.com/emilkowalski/skills (skills/apple-design)
+License: MIT (Emil Kowalski)
+Bundled in the anti-vibe-code kit (2026-12). The copy may carry small local edits
+(safety notes, fixes); compare with upstream for the original.

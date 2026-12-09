@@ -1,0 +1,4 @@
+Source: https://github.com/addyosmani/agent-skills/tree/main/skills/constraint-driven-development (Addy Osmani, MIT, LICENSE kept; repo ~100k stars).
+Copied by hand 2026-10-03. The repo's marketplace plugin, hooks/ (sdd-cache, simplify-ignore, session-start shell hooks), commands and npx "skills add" installer were NOT installed or run.
+Vetted: every copied file read in full (SKILL.md + references/floor-guard.md; floor-guard is a reference Node script inside markdown, read-only git commands, never auto-run). No telemetry, remote installers or injection text; source-driven explicitly treats fetched docs as untrusted data.
+Local edits: one "Local notes" block under the title adapting it to a ship-fast workflow (no routine questions; defaults instead of interview; slow checks after push, fix forward) and mapping commands/skills this harness doesn't have to ones it does.

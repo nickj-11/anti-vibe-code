@@ -1,0 +1,1 @@
+Source: https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/product-proof-saas (MIT, commit d5bd3a7)

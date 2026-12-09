@@ -1,0 +1,6 @@
+Source: https://github.com/LottieFiles/motion-design-skill (skills/motion-design)
+Repo: LottieFiles/motion-design-skill (LottieFiles, official) - MIT
+Commit: f9a8a041b851 (2026-05-18). Vetted + installed 2026-10-02 (all 17 files read; markdown only, no scripts, no network).
+Local edits:
+- Added a local note: Corporate archetype + restraint for product UI, reduced-motion always, pairs with motion-react/gsap/review-animations.
+- Softened "always three motion layers" (primary always; secondary/ambient only when meaningful) in SKILL.md and reference/quality-checklist.md, to match the "edit, don't stack" lesson.

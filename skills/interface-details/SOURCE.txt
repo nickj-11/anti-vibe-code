@@ -1,0 +1,4 @@
+Source: https://github.com/detaildotdesign/skill (MIT), copied 2026-10-02 from skills/ (SKILL.md + details/*.md) plus README.md.
+Vetted: markdown only, no scripts/hooks/binaries/telemetry. Installed by copying files; the README's `npx skills add` installer was NOT run.
+Local note: on marketing-site demos, override interactivity-4 ("pointer cursor only for navigation") - interactive mockup controls get cursor: pointer/grab so visitors can tell they are live.
+The AGENTS.md "Optimization" chapter does not exist upstream.

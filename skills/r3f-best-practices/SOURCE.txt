@@ -1,0 +1,11 @@
+Source: https://github.com/emalorenzo/three-agent-skills (skills/r3f-best-practices + R3F_BEST_PRACTICES.md), skill v1.1.0.
+License: MIT per package.json and SKILL.md frontmatter (repo ships no LICENSE file).
+Copied by hand 2026-10-03 (npx installer NOT run; .zip NOT copied). Vetted: SKILL.md, 7 rule files, compiled R3F_BEST_PRACTICES.md (risk-scanned in full, edited sections read). Markdown only.
+Local edits (upstream was wrong or stale for R3F 9 / React 19 / zustand 5):
+- canvas-linear-flat: upstream said use linear+flat "for correct colors"; reversed (defaults are correct).
+- component-forwardref: React 19 ref-as-prop.
+- zustand shallow as 2nd arg -> useShallow; noted subscribeWithSelector needed for selector subscribe.
+- drei-use-gltf: clone note (SkeletonUtils/<Clone> for skinned, instancing for many copies).
+- perf-visibility-toggle: fixed undefined variable in example.
+- r3f-perf flagged as unpublished since 2024-11.
+- Local-notes block at top; compiled doc path fixed to this folder.
